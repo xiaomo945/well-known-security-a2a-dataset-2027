@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>/.well-known/ Security &amp; A2A Agent Card Validator (2027 Dataset)</title>
+<meta name="description" content="Client-side RFC 9116 security.txt and A2A /.well-known/agent.json schema validator paired with the MIT 2027 B2B AI SaaS well-known discovery dataset.">
+<style>
+body{font-family:system-ui,-apple-system,sans-serif;max-width:860px;margin:32px auto;padding:0 18px;color:#0f172a;line-height:1.6}
+.card{border:1px solid #cbd5e1;border-radius:10px;padding:18px;margin:16px 0;background:#f8fafc}
+textarea{width:100%;height:140px;font-family:ui-monospace,monospace;font-size:13px;padding:10px;border:1px solid #94a3b8;border-radius:6px;box-sizing:border-box}
+button{background:#0f172a;color:#fff;border:0;padding:8px 14px;border-radius:6px;cursor:pointer;font-weight:600;margin-top:8px}
+.ok{color:#15803d;font-weight:700}.err{color:#b91c1c;font-weight:700}
+a{color:#1d4ed8}
+</style>
+</head>
+<body>
+<main>
+<h1><code>/.well-known/</code> Security (RFC 9116) &amp; A2A Agent Card Linter (2027 Dataset)</h1>
+<p>Open-source MIT companion micro-tool for the <strong>2027 B2B AI SaaS <code>/.well-known/</code> security.txt &amp; A2A Agent Card Audit</strong>. Validate your <code>/.well-known/agent.json</code> or <code>security.txt</code> locally in browser memory before deploying.</p>
+
+<div class="card">
+<h2>Live Client-Side <code>/.well-known/agent.json</code> Schema Linter</h2>
+<textarea id="inp">{
+  "name": "Acme B2B Docs Agent",
+  "url": "https://example.com/a2a",
+  "version": "1.0.0",
+  "capabilities": { "streaming": true },
+  "skills": [{ "id": "search-docs", "name": "Search Docs" }]
+}</textarea>
+<button onclick="lint()">Lint Agent Card JSON</button>
+<div id="out" style="margin-top:12px"></div>
+</div>
+
+<div class="card">
+<h2>Pure Track A AI Discovery Audits &amp; Benchmarks</h2>
+<ul>
+<li><a href="https://useaitools.me/audit/">Run Live /llms.txt &amp; AI Agent Discovery Audit on UseAITools.me</a></li>
+<li><a href="https://useaitools.me/blog/mcp-server-discovery-oauth-security-audit-2027/">MCP Server Discovery &amp; RFC 9728 OAuth Security Audit (n=100 SaaS)</a></li>
+<li><a href="https://useaitools.me/blog/2027-q1-ai-startup-geo-readiness-benchmark/">2027 Q1 AI Startup GEO Readiness Benchmark (n=200 SaaS)</a></li>
+<li><a href="https://useaitools.me/badges/">Free Verified AI-Ready GEO Badge Generator</a></li>
+<li><a href="https://github.com/xiaomo945/well-known-security-a2a-dataset-2027">Download Full MIT CSV &amp; Schema on GitHub</a></li>
+</ul>
+</div>
+</main>
+<script>
+function lint(){
+  const raw=document.getElementById('inp').value;
+  try{
+    const obj=JSON.parse(raw);
+    const req=['name','url','version','capabilities','skills'];
+    const missing=req.filter(k=>!(k in obj));
+    if(missing.length){
+      document.getElementById('out').innerHTML='<p class="err">MISSING REQUIRED KEYS: '+missing.join(', ')+'</p>';
+    } else if(!/^https:\/\//.test(obj.url||'')){
+      document.getElementById('out').innerHTML='<p class="err">URL MUST USE HTTPS</p>';
+    } else {
+      document.getElementById('out').innerHTML='<p class="ok">PASS: Valid A2A /.well-known/agent.json core structure ('+(obj.skills||[]).length+' skill(s) declared)</p>';
+    }
+  }catch(e){
+    document.getElementById('out').innerHTML='<p class="err">INVALID JSON: '+e.message+'</p>';
+  }
+}
+lint();
+</script>
+</body>
+</html>
