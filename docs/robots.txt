@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xiaomo945.github.io/well-known-security-a2a-dataset-2027/sitemap.xml
