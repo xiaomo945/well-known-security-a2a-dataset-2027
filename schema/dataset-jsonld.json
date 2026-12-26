@@ -1,0 +1,21 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2027 Q1 B2B AI & SaaS .well-known/ Security & Agent Discovery Audit (n = 200)",
+  "description": "Live HTTP benchmark of 200 B2B AI and SaaS domains measuring RFC 9116 security.txt expiry rot, Google A2A Agent Card adoption, RFC 9728 OAuth protected-resource discovery, HTTP security headers, and .well-known HTML Soft-404 traps.",
+  "url": "https://useaitools.me/blog/b2b-ai-saas-well-known-security-a2a-agent-audit-2027/",
+  "license": "https://opensource.org/licenses/MIT",
+  "datePublished": "2026-12-26",
+  "creator": {
+    "@type": "Organization",
+    "name": "UseAITools.me",
+    "url": "https://useaitools.me/"
+  },
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://useaitools.me/assets/study15_200_well_known_security_a2a_sanitized.csv"
+    }
+  ]
+}

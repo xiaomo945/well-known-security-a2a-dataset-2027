@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset in journalism, security research, or agent discovery benchmarks, please cite it as below."
+type: dataset
+title: "2027 Q1 B2B AI & SaaS .well-known/ Security & A2A Agent Discovery Dataset (n = 200)"
+version: "1.0.0"
+date-released: "2026-12-26"
+license: "MIT"
+url: "https://useaitools.me/blog/b2b-ai-saas-well-known-security-a2a-agent-audit-2027/"
+repository-code: "https://github.com/xiaomo945/well-known-security-a2a-dataset-2027"
+authors:
+  - name: "UseAITools.me Research"
+keywords:
+  - security-txt
+  - rfc-9116
+  - a2a-agent-card
+  - rfc-9728
+  - oauth-protected-resource
+  - well-known
+  - b2b-saas

@@ -1,0 +1,201 @@
+domain,company,cohort,home_status,has_hsts,has_csp,has_xcto,has_link_header,security_txt_state,security_txt_status,security_txt_html_soft404,security_txt_has_contact,security_txt_has_expires,security_txt_expired,security_txt_expires_date,security_txt_days_expired,security_txt_has_encryption,security_txt_has_policy,a2a_valid_json,a2a_html_soft404,rfc9728_valid_json,rfc9728_html_soft404,oidc_valid_json,soft404_count,soft404_endpoints,discovery_gap_score
+overstandlabs.com,Overstand Labs,YC AI Startup,200,true,false,false,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+fly.io,Fly.io,B2B SaaS,200,false,true,true,true,VALID_CURRENT,200,false,true,true,false,2027-10-22,0,false,true,true,false,true,false,false,0,,10
+vercel.com,Vercel,B2B SaaS,200,true,true,true,true,VALID_CURRENT,200,false,true,true,false,2027-09-28,0,false,true,false,false,false,false,true,0,,30
+leeroo.com,Leeroo,YC AI Startup,200,true,true,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,true,false,2,/.well-known/oauth-protected-resource;/.well-known/openid-configuration,80
+supabase.com,Supabase,B2B SaaS,200,true,true,true,true,MISSING_EXPIRES,200,false,true,false,false,,0,false,false,false,false,false,false,false,0,,45
+menza.ai,Menza,YC AI Startup,200,false,false,false,false,HTML_SOFT_404,200,true,false,false,false,,0,false,false,false,true,false,true,false,5,/.well-known/security.txt;/.well-known/agent.json;/.well-known/agent-card.json;/.well-known/oauth-protected-resource;/.well-known/openid-configuration,100
+e2b.dev,E2B,MCP & AI Infra,200,true,true,true,false,VALID_CURRENT,200,false,true,true,false,2028-12-22,0,false,true,false,false,false,false,false,0,,30
+navan.com,Navan,Enterprise SaaS,200,true,true,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+docs.cohere.com,Cohere,Dev & AI API,200,true,false,true,true,VALID_CURRENT,200,false,true,true,false,2027-04-30,0,false,false,false,false,true,false,false,0,,25
+crewai.com,CrewAI,MCP & AI Infra,200,true,true,true,true,VALID_CURRENT,200,false,true,true,false,2027-05-27,0,false,true,false,false,true,false,true,0,,15
+mercury.com,Mercury,Enterprise SaaS,200,true,true,false,true,MISSING,404,false,false,false,false,,0,false,false,false,false,true,false,false,0,,45
+docs.mistral.ai,Mistral AI,Dev & AI API,200,true,false,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+github.com,GitHub,AI Pricing SaaS,200,true,true,true,false,VALID_CURRENT,200,false,true,true,false,2027-01-25,0,false,true,false,false,false,false,false,0,,30
+portkey.ai,Portkey,MCP & AI Infra,200,false,false,false,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,80
+v0.dev,v0,AI Pricing SaaS,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,true,false,false,0,,45
+trylapis.com,Lapis,YC AI Startup,200,true,true,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+platform.claude.com,Anthropic Docs,Dev & AI API,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+bolt.new,Bolt.new,AI Pricing SaaS,200,true,true,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,true,false,false,0,,45
+render.com,Render,B2B SaaS,200,true,true,true,true,VALID_CURRENT,200,false,true,true,false,2027-10-03,0,false,true,false,false,false,false,false,0,,30
+railway.com,Railway,B2B SaaS,200,false,true,false,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+developers.deepgram.com,Deepgram,Dev & AI API,200,true,false,true,true,VALID_CURRENT,200,false,true,true,false,2027-04-30,0,false,false,false,false,true,false,false,0,,25
+ramp.com,Ramp,Enterprise SaaS,200,true,true,true,true,VALID_CURRENT,200,false,true,true,false,2027-03-18,0,false,false,false,false,false,false,false,0,,30
+zuplo.com,Zuplo,MCP & AI Infra,200,true,false,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,true,false,true,0,,55
+unkey.com,Unkey,MCP & AI Infra,200,true,false,false,false,VALID_CURRENT,200,false,true,true,false,2027-11-25,0,false,true,false,false,false,false,false,0,,40
+mspilot.io,MSPilot,YC AI Startup,200,true,false,false,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+grok.com,Grok,AI Pricing SaaS,200,true,true,true,true,VALID_CURRENT,200,false,true,true,false,2027-04-20,0,false,false,false,false,false,false,false,0,,30
+brex.com,Brex,Enterprise SaaS,200,true,true,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+planetscale.com,PlanetScale,B2B SaaS,200,false,true,false,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+devin.ai,Devin,AI Pricing SaaS,200,true,false,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+docs.perplexity.ai,Perplexity API,Dev & AI API,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,true,false,false,false,false,0,,45
+neon.tech,Neon,B2B SaaS,200,true,false,false,true,VALID_CURRENT,200,false,true,true,false,2027-12-01,0,false,true,false,false,false,false,false,0,,40
+spendesk.com,Spendesk,Enterprise SaaS,200,true,true,false,false,VALID_CURRENT,200,false,true,true,false,2027-10-01,0,false,false,false,false,false,false,false,0,,30
+stormy.ai,Stormy,YC AI Startup,200,true,true,true,false,HTML_SOFT_404,200,true,false,false,false,,0,false,false,false,true,false,true,false,5,/.well-known/security.txt;/.well-known/agent.json;/.well-known/agent-card.json;/.well-known/oauth-protected-resource;/.well-known/openid-configuration,80
+recurly.com,Recurly,Enterprise SaaS,200,true,false,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+mintlify.com,Mintlify,MCP & AI Infra,200,true,false,false,true,MISSING,404,false,false,false,false,,0,false,false,false,false,true,false,true,0,,55
+autumn.ai,Autumn,YC AI Startup,200,true,true,true,false,MISSING,404,false,false,false,false,,0,false,false,true,false,false,false,false,0,,45
+adyen.com,Adyen,Enterprise SaaS,200,true,true,true,false,VALID_CURRENT,200,false,true,true,false,2028-12-31,0,true,true,false,false,false,false,false,0,,30
+assemblyai.com,AssemblyAI,Dev & AI API,200,true,true,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+speakeasy.com,Speakeasy,MCP & AI Infra,200,true,false,false,true,VALID_CURRENT,200,false,true,true,false,2027-12-01,0,false,true,true,false,false,false,false,0,,25
+turso.tech,Turso,B2B SaaS,200,true,true,false,false,MISSING_EXPIRES,200,false,true,false,false,,0,false,true,false,false,false,false,false,0,,45
+useautumn.com,Autumn,YC AI Startup,200,true,true,false,true,VALID_CURRENT,200,false,true,true,false,2027-11-30,0,false,true,true,false,false,false,false,0,,15
+grammarly.com,Grammarly,AI Pricing SaaS,200,true,true,true,false,MISSING_EXPIRES,200,false,true,false,false,,0,false,true,false,false,false,false,false,0,,45
+docs.pinecone.io,Pinecone,Dev & AI API,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,true,false,false,false,false,0,,45
+upstash.com,Upstash,B2B SaaS,200,true,true,false,true,VALID_CURRENT,200,false,true,true,false,2027-09-29,0,false,true,false,false,false,false,false,0,,30
+readme.com,ReadMe,MCP & AI Infra,200,true,false,false,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+youshift.com,YouShift,YC AI Startup,200,false,false,false,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,80
+clerk.com,Clerk,B2B SaaS,200,true,false,true,true,EXPIRED,200,false,true,true,true,2026-12-01,25,false,true,false,false,true,false,false,0,,50
+chargebee.com,Chargebee,Enterprise SaaS,200,true,true,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+developers.llamaindex.ai,LlamaIndex,Dev & AI API,200,true,false,false,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+raycast.com,Raycast,AI Pricing SaaS,200,true,true,true,true,VALID_CURRENT,200,false,true,true,false,2027-12-20,0,false,false,false,false,false,false,false,0,,30
+stainless.com,Stainless,MCP & AI Infra,200,true,true,true,false,HTML_SOFT_404,200,true,false,false,false,,0,false,false,false,true,false,true,false,5,/.well-known/security.txt;/.well-known/agent.json;/.well-known/agent-card.json;/.well-known/oauth-protected-resource;/.well-known/openid-configuration,80
+docs.langchain.com,LangChain,Dev & AI API,200,true,true,true,true,VALID_CURRENT,200,false,true,true,false,2030-04-01,0,false,true,true,false,false,false,false,0,,15
+copy.ai,Copy.ai,AI Pricing SaaS,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+scalar.com,Scalar,MCP & AI Infra,200,false,false,false,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,true,0,,80
+zuora.com,Zuora,Enterprise SaaS,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,true,false,true,0,,45
+mollie.com,Mollie,Enterprise SaaS,200,true,false,true,true,VALID_CURRENT,200,false,true,true,false,2027-09-01,0,true,true,false,false,false,false,false,0,,40
+aviro.ai,Aviro,YC AI Startup,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+trymonte.ai,Monte,YC AI Startup,200,true,false,false,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+framer.com,Framer,AI Pricing SaaS,200,true,false,true,true,VALID_CURRENT,200,false,true,true,false,2027-11-01,0,false,false,false,false,false,false,false,0,,40
+workos.com,WorkOS,B2B SaaS,200,false,true,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+buildwithfern.com,Fern,MCP & AI Infra,200,true,false,false,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+getlago.com,Lago,Enterprise SaaS,200,false,false,false,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,80
+convex.dev,Convex,B2B SaaS,200,true,true,false,true,VALID_CURRENT,200,false,true,true,false,2027-09-01,0,false,false,false,false,false,false,false,0,,30
+anyscale.com,Anyscale,Dev & AI API,200,true,false,false,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+docs.runpod.io,RunPod,Dev & AI API,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,true,false,false,false,false,0,,45
+auth0.com,Auth0,B2B SaaS,200,true,true,true,true,VALID_CURRENT,200,false,true,true,false,2028-01-01,0,true,true,false,false,false,false,false,0,,30
+brickanta.com,Brickanta,YC AI Startup,200,true,false,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+docs.helicone.ai,Helicone,Dev & AI API,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,true,false,false,false,false,0,,45
+ngrok.com,ngrok,MCP & AI Infra,200,true,true,true,true,VALID_CURRENT,200,false,true,true,false,2027-09-30,0,false,true,false,false,true,false,true,0,,15
+partcl.com,Partcl,YC AI Startup,200,false,false,false,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,80
+postmarkapp.com,Postmark,B2B SaaS,200,true,false,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+pollen.cx,Pollen,YC AI Startup,200,true,true,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+developers.cloudflare.com,Cloudflare Docs,Dev & AI API,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+docs.coreweave.com,Weights & Biases,Dev & AI API,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,false,true,true,false,false,1,/.well-known/agent-card.json,65
+metronome.com,Metronome,Enterprise SaaS,200,false,false,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,80
+resend.com,Resend,B2B SaaS,200,true,true,true,true,MISSING_EXPIRES,200,false,true,false,false,,0,false,true,false,false,true,false,false,0,,30
+temporal.io,Temporal,MCP & AI Infra,200,true,true,true,true,VALID_CURRENT,200,false,true,true,false,2027-12-15,0,false,true,false,false,false,false,false,0,,30
+postman.com,Postman,MCP & AI Infra,200,true,false,true,false,VALID_CURRENT,200,false,true,true,false,2026-12-31,0,false,true,false,false,false,false,false,0,,40
+maxio.com,Maxio,Enterprise SaaS,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+withorb.com,Orb,Enterprise SaaS,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+buttoncomputer.com,Button Computer,YC AI Startup,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,true,false,true,0,,45
+neon.com,Neon,Dev & AI API,200,true,false,false,true,VALID_CURRENT,200,false,true,true,false,2027-12-01,0,false,true,false,false,false,false,false,0,,40
+delineate.pro,Delineate,YC AI Startup,200,true,false,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+aircaps.ai,AirCaps AI,YC AI Startup,200,true,false,true,false,VALID_CURRENT,200,false,true,true,false,2027-11-29,0,false,false,false,false,false,false,false,0,,40
+stripe.com,Stripe,B2B SaaS,200,true,true,true,false,VALID_CURRENT,200,false,true,true,false,2026-12-31,0,false,true,false,false,false,false,false,0,,30
+docs.convex.dev,Convex,Dev & AI API,200,true,false,false,false,VALID_CURRENT,200,false,true,true,false,2027-09-01,0,false,false,false,false,false,false,false,0,,40
+trychroma.com,Chroma,MCP & AI Infra,200,true,false,false,false,HTML_SOFT_404,200,true,false,false,false,,0,false,false,false,true,false,true,false,5,/.well-known/security.txt;/.well-known/agent.json;/.well-known/agent-card.json;/.well-known/oauth-protected-resource;/.well-known/openid-configuration,90
+velum-labs.com,Velum Labs,YC AI Startup,200,true,false,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+stytch.com,Stytch,B2B SaaS,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+tipalti.com,Tipalti,Enterprise SaaS,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+retool.com,Retool,MCP & AI Infra,200,true,true,true,true,VALID_CURRENT,200,false,true,true,false,2027-03-04,0,false,true,false,false,false,false,false,0,,30
+docs.browserbase.com,Browserbase,Dev & AI API,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,true,false,false,false,false,0,,45
+figma.com,Figma,MCP & AI Infra,200,true,true,true,false,VALID_CURRENT,200,false,true,true,false,2027-10-21,0,false,true,false,false,false,false,true,0,,30
+taxjar.com,TaxJar,Enterprise SaaS,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+pleo.io,Pleo,Enterprise SaaS,200,true,false,true,false,VALID_CURRENT,200,false,true,true,false,2030-12-31,0,false,true,false,false,false,false,false,0,,40
+atlassian.com,Atlassian,MCP & AI Infra,200,true,true,true,false,VALID_CURRENT,200,false,true,true,false,2027-02-04,0,true,true,false,false,false,false,false,0,,30
+docs.turso.tech,Turso,Dev & AI API,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,true,false,false,false,false,0,,45
+orm.drizzle.team,Drizzle ORM,Dev & AI API,200,false,false,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,80
+bill.com,BILL,Enterprise SaaS,200,true,false,false,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+paddle.com,Paddle,B2B SaaS,200,true,true,true,false,VALID_CURRENT,200,false,true,true,false,2027-01-22,0,true,true,false,false,false,false,false,0,,30
+uplane.com,Uplane,YC AI Startup,200,true,true,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+webflow.com,Webflow,MCP & AI Infra,200,true,true,true,true,MISSING,0,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+airbase.com,Airbase,Enterprise SaaS,200,false,false,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,80
+atlog.ai,Atlog,YC AI Startup,200,true,false,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+pipedream.com,Pipedream,MCP & AI Infra,200,false,false,false,false,MISSING,503,false,false,false,false,,0,false,false,false,false,false,false,false,0,,80
+twilio.com,Twilio,B2B SaaS,200,true,false,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+docs.netlify.com,Netlify,Dev & AI API,200,true,false,false,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+sentry.io,Sentry,B2B SaaS,200,true,true,true,false,MISSING_EXPIRES,200,false,true,false,false,,0,true,true,false,true,true,false,false,3,/.well-known/agent.json;/.well-known/agent-card.json;/.well-known/openid-configuration,50
+quantstruct.com,Quantstruct,YC AI Startup,200,true,false,false,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+appwrite.io,Appwrite,Dev & AI API,200,false,false,false,true,VALID_CURRENT,200,false,true,true,false,2027-12-26,0,false,true,true,false,false,false,false,0,,35
+grafana.com,Grafana,B2B SaaS,200,true,false,false,false,VALID_CURRENT,200,false,true,true,false,2029-12-31,0,true,true,false,false,false,false,false,0,,40
+avalara.com,Avalara,Enterprise SaaS,200,true,true,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+ziphq.com,Zip,Enterprise SaaS,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+amplitude.com,Amplitude,B2B SaaS,200,true,true,false,true,VALID_CURRENT,200,false,true,true,false,2028-12-31,0,false,true,true,false,false,false,false,0,,15
+docs.railway.com,Railway,Dev & AI API,200,false,false,false,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,80
+serafis.ai,Serafis,YC AI Startup,200,true,false,false,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+typeform.com,Typeform,MCP & AI Infra,200,false,false,true,true,MISSING,403,false,false,false,false,,0,false,false,false,false,false,false,false,0,,80
+box.com,Box,MCP & AI Infra,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+miro.com,Miro,MCP & AI Infra,200,true,true,true,true,VALID_CURRENT,200,false,true,true,false,2030-12-30,0,false,false,false,false,false,false,false,0,,30
+posthog.com,PostHog,B2B SaaS,200,true,false,false,false,VALID_CURRENT,200,false,true,true,false,2027-08-30,0,true,true,false,false,false,false,false,0,,40
+deel.com,Deel,Enterprise SaaS,200,true,false,true,true,VALID_CURRENT,200,false,true,true,false,2027-07-21,0,false,true,false,false,false,false,false,0,,40
+docs.digitalocean.com,DigitalOcean,Dev & AI API,200,false,true,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+launchdarkly.com,LaunchDarkly,B2B SaaS,200,true,false,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+pigment.com,Pigment,Enterprise SaaS,200,true,false,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+datadoghq.com,Datadog,B2B SaaS,200,true,true,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+prisma.io,Prisma,Dev & AI API,200,true,true,true,true,VALID_CURRENT,200,false,true,true,false,2027-04-28,0,false,true,false,false,true,false,false,0,,15
+onlook.com,Onlook,YC AI Startup,200,true,false,false,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+qonto.com,Qonto,Enterprise SaaS,200,true,false,true,false,MISSING_EXPIRES,200,false,true,false,false,,0,true,false,false,false,false,false,false,0,,55
+bun.sh,Bun,Dev & AI API,200,true,false,false,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+dropbox.com,Dropbox,MCP & AI Infra,200,true,true,true,false,INVALID_TEXT,200,false,false,false,false,,0,false,false,false,false,false,false,true,0,,60
+remote.com,Remote,Enterprise SaaS,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+plexe.ai,Plexe,YC AI Startup,200,false,false,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,80
+bitwarden.com,Bitwarden,MCP & AI Infra,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+developer.hashicorp.com,HashiCorp,Dev & AI API,200,true,false,false,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+frekil.com,Frekil,YC AI Startup,200,false,false,false,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,80
+sourcegraph.com,Sourcegraph,B2B SaaS,200,true,false,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,true,false,true,0,,55
+squareup.com,Square,MCP & AI Infra,200,true,false,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+ambral.com,Ambral,YC AI Startup,200,false,false,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,80
+docs.docker.com,Docker Docs,Dev & AI API,200,true,false,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+konghq.com,Kong,MCP & AI Infra,200,false,true,false,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+replit.com,Replit,B2B SaaS,200,true,true,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+edexia.com,Edexia,YC AI Startup,200,true,false,true,true,VALID_CURRENT,200,false,true,true,false,2027-12-03,0,false,true,false,false,false,false,false,0,,40
+rippling.com,Rippling,Enterprise SaaS,200,true,false,false,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+withnixo.com,Nixo,YC AI Startup,200,true,false,false,false,HTML_SOFT_404,200,true,false,false,false,,0,false,false,false,true,false,true,false,5,/.well-known/security.txt;/.well-known/agent.json;/.well-known/agent-card.json;/.well-known/oauth-protected-resource;/.well-known/openid-configuration,90
+trigger.dev,Trigger.dev,Dev & AI API,200,true,true,false,false,VALID_CURRENT,200,false,true,true,false,2027-09-01,0,false,true,false,false,false,false,false,0,,30
+linear.app,Linear,B2B SaaS,200,true,true,true,true,VALID_CURRENT,200,false,true,true,false,2027-12-31,0,true,true,false,false,false,false,false,0,,30
+oysterhr.com,Oyster,Enterprise SaaS,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+docs.deno.com,Deno,Dev & AI API,200,false,false,false,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,80
+factorialhr.com,Factorial,Enterprise SaaS,200,true,true,true,true,VALID_CURRENT,200,false,true,true,false,2027-12-01,0,true,true,false,false,false,false,false,0,,30
+lattice.com,Lattice,Enterprise SaaS,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+captain.dev,Captain,YC AI Startup,200,true,true,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+windsurf.com,Windsurf,B2B SaaS,200,true,false,true,true,HTML_SOFT_404,200,true,false,false,false,,0,false,false,false,true,false,true,false,5,/.well-known/security.txt;/.well-known/agent.json;/.well-known/agent-card.json;/.well-known/oauth-protected-resource;/.well-known/openid-configuration,90
+cursor.com,Cursor,B2B SaaS,200,true,true,true,true,VALID_CURRENT,200,false,true,true,false,2027-12-15,0,false,true,false,true,false,true,false,4,/.well-known/agent.json;/.well-known/agent-card.json;/.well-known/oauth-protected-resource;/.well-known/openid-configuration,50
+docs.temporal.io,Temporal,Dev & AI API,200,true,false,false,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+pennylane.com,Pennylane,Enterprise SaaS,200,true,true,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+payfit.com,PayFit,Enterprise SaaS,200,false,true,false,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+inngest.com,Inngest,Dev & AI API,200,true,false,false,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+agenticfabriq.com,Agentic Fabriq,YC AI Startup,200,true,false,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+movedot.ai,MOVEdot,YC AI Startup,200,false,true,false,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+cactuscompute.com,Cactus Compute,YC AI Startup,200,true,false,false,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+docs.stripe.com,Stripe Docs,Dev & AI API,200,true,true,false,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+coderabbit.ai,CodeRabbit,B2B SaaS,200,true,true,true,true,VALID_CURRENT,200,false,true,true,false,2027-12-31,0,false,true,false,false,false,false,false,0,,30
+cultureamp.com,Culture Amp,Enterprise SaaS,200,true,false,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+tigrisdata.com,Tigris Data,Dev & AI API,200,true,false,true,true,VALID_CURRENT,200,false,true,true,false,2027-10-26,0,false,true,true,false,false,false,false,0,,25
+greptile.com,Greptile,B2B SaaS,200,true,false,false,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+outship.ai,Outship,YC AI Startup,200,true,false,false,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+brickwiseai.com,Brickwise,YC AI Startup,200,true,false,false,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+mixpanel.com,Mixpanel,B2B SaaS,200,true,true,true,true,VALID_CURRENT,200,false,true,true,false,2027-05-18,0,false,true,false,false,false,false,false,0,,30
+graphite.dev,Graphite,B2B SaaS,200,true,true,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+plaid.com,Plaid,Dev & AI API,200,true,false,false,false,VALID_CURRENT,200,false,true,true,false,2027-12-31,0,false,false,false,false,false,false,false,0,,40
+developer.paddle.com,Paddle,Dev & AI API,200,true,true,true,true,VALID_CURRENT,200,false,true,true,false,2027-04-17,0,false,true,false,false,false,false,false,0,,30
+openai.com,OpenAI,B2B SaaS,200,true,true,true,false,MISSING_EXPIRES,200,false,true,false,false,,0,true,true,false,false,false,false,false,0,,45
+hibob.com,HiBob,Enterprise SaaS,200,true,false,true,false,MISSING,403,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+getkashikoi.com,Kashikoi,YC AI Startup,200,true,false,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+zavo.ai,Zavo,YC AI Startup,200,true,true,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+anthropic.com,Anthropic,B2B SaaS,200,true,true,true,false,VALID_CURRENT,200,false,true,true,false,2027-11-01,0,false,true,false,false,false,false,false,0,,30
+lever.co,Lever,Enterprise SaaS,200,true,true,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+cohere.com,Cohere,B2B SaaS,200,true,false,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+oxus-ai.com,Oxus,YC AI Startup,200,true,false,false,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+docs.descope.com,Descope,Dev & AI API,200,true,true,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+ashbyhq.com,Ashby,Enterprise SaaS,200,true,true,true,false,VALID_CURRENT,200,false,true,true,false,2027-11-30,0,false,true,false,false,false,false,false,0,,30
+workable.com,Workable,Enterprise SaaS,200,true,false,false,true,MISSING,404,false,false,false,false,,0,false,false,false,false,true,false,false,0,,55
+docs.daily.co,Daily.co,Dev & AI API,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,true,false,false,false,false,0,,45
+mistral.ai,Mistral AI,B2B SaaS,200,true,true,true,false,VALID_CURRENT,200,false,true,true,false,2027-05-05,0,false,false,false,false,false,false,false,0,,30
+vybe.build,Vybe,YC AI Startup,200,true,false,false,false,HTML_SOFT_404,200,true,false,false,false,,0,false,false,false,true,true,false,true,3,/.well-known/security.txt;/.well-known/agent.json;/.well-known/agent-card.json,75
+greenhouse.com,Greenhouse,Enterprise SaaS,200,false,false,true,true,EXPIRED,200,false,true,true,true,2026-02-01,328,true,true,false,false,false,false,false,0,,75
+fireworks.ai,Fireworks AI,B2B SaaS,200,true,true,false,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+docs.novu.co,Novu,Dev & AI API,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,true,false,false,false,false,0,,45
+checkr.com,Checkr,Enterprise SaaS,200,true,true,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+vetnio.com,Vetnio,YC AI Startup,200,true,false,true,true,VALID_CURRENT,200,false,true,true,false,2027-11-17,0,false,false,false,false,false,false,false,0,,40
+groq.com,Groq,B2B SaaS,200,true,true,false,false,MISSING_EXPIRES,200,false,true,false,false,,0,false,false,false,false,false,false,false,0,,45
+together.ai,Together AI,B2B SaaS,200,false,true,true,true,VALID_CURRENT,200,false,true,true,false,2028-09-30,0,false,true,false,false,false,false,false,0,,40
+typesense.org,Typesense,Dev & AI API,200,false,false,false,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,80
+mux.com,Mux,Dev & AI API,200,true,false,false,false,MISSING_EXPIRES,200,false,true,false,false,,0,false,false,false,false,false,false,false,0,,55
+replicate.com,Replicate,B2B SaaS,200,true,false,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+adaptional.com,Adaptional,YC AI Startup,200,true,false,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,70
+preseen.com,Preseen,YC AI Startup,200,true,true,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,true,false,false,0,,45
+pave.com,Pave,Enterprise SaaS,200,false,false,true,true,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,80
+docs.knock.app,Knock,Dev & AI API,200,true,true,false,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
+getstream.io,Stream,Dev & AI API,200,true,true,true,false,MISSING,404,false,false,false,false,,0,false,false,false,false,false,false,false,0,,60
