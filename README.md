@@ -40,3 +40,6 @@
 - `charts/study15-200-well-known-security-a2a-2027.svg`: Standalone 960x520 SVG chart for journalism and editorial embedding.
 - `schema/dataset-jsonld.json`: Schema.org `Dataset` + `DataDownload` JSON-LD metadata.
 - `datapackage.json` & `CITATION.cff`: Frictionless Data and academic citation manifests.
+
+### Empirical Research: 2027 B2B AI SaaS Status Page & Incident Platform Wars (#41)
+- **Full Empirical Report**: [2027 B2B AI SaaS Status Page & Incident Platform Audit](https://useaitools.me/blog/b2b-ai-saas-status-page-incident-platform-wars-2027/) (Atlassian Statuspage leads at 51 domains vs incident.io at 33 and Better Stack at 10, while 81.4% of YC AI startups lack a public `status.*` endpoint)
