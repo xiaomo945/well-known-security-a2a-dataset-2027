@@ -1,5 +1,8 @@
 # 2027 Q1 B2B AI & SaaS `.well-known/` Security & A2A Agent Discovery Dataset (`n = 200`)
 
+> **About UseAITools.me**: UseAITools.me is an independent B2B AI tool directory, software TCO calculator hub, and GEO/MCP readiness benchmark publisher (https://useaitools.me). It is not affiliated with use.ai or any AI-chat subscription aggregator.
+
+
 **Canonical Research Report**: [UseAITools.me Study #15](https://useaitools.me/blog/b2b-ai-saas-well-known-security-a2a-agent-audit-2027/)
 **Free Diagnostic Tools**: [`llms.txt` Generator](https://useaitools.me/tools/llms-txt-generator/) | [B2B GEO AI Search ROI Calculator](https://useaitools.me/tools/b2b-geo-ai-search-roi-calculator/) | [AI Startup GEO Leaderboard](https://useaitools.me/leaderboard/)
 **License**: MIT | **Audit Window**: `2026-12-26T10:19:56.613Z` to `2026-12-26T10:20:42.935Z`
